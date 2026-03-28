@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MeuSiteASP.NET\\CalculoIdade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|Itens de Solu\u00E7\u00E3o{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|C:\\MeuSiteASP.NET\\CalculoIdade\\README.md||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|Itens de Solu\u00E7\u00E3o{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}|solutionrelative:README.md||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{531C4D9D-BE5A-47C3-89D7-94BCCDF4C3A0}|CalculoIdade\\CalculoIdade.csproj|c:\\meusiteasp.net\\calculoidade\\calculoidade\\8.registro de doa\u00E7\u00F5es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{531C4D9D-BE5A-47C3-89D7-94BCCDF4C3A0}|CalculoIdade\\CalculoIdade.csproj|solutionrelative:calculoidade\\8.registro de doa\u00E7\u00F5es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{531C4D9D-BE5A-47C3-89D7-94BCCDF4C3A0}|CalculoIdade\\CalculoIdade.csproj|c:\\meusiteasp.net\\calculoidade\\calculoidade\\7.calculando a idade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{531C4D9D-BE5A-47C3-89D7-94BCCDF4C3A0}|CalculoIdade\\CalculoIdade.csproj|solutionrelative:calculoidade\\7.calculando a idade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\MeuSiteASP.NET\\CalculoIdade\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\MeuSiteASP.NET\\CalculoIdade\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-28T00:09:50.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "8.Registro de doa\u00E7\u00F5es.cs",
+              "DocumentMoniker": "C:\\MeuSiteASP.NET\\CalculoIdade\\CalculoIdade\\8.Registro de doa\u00E7\u00F5es.cs",
+              "RelativeDocumentMoniker": "CalculoIdade\\8.Registro de doa\u00E7\u00F5es.cs",
+              "ToolTip": "C:\\MeuSiteASP.NET\\CalculoIdade\\CalculoIdade\\8.Registro de doa\u00E7\u00F5es.cs",
+              "RelativeToolTip": "CalculoIdade\\8.Registro de doa\u00E7\u00F5es.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwEQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T03:28:53.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "7.Calculando a idade.cs",
+              "DocumentMoniker": "C:\\MeuSiteASP.NET\\CalculoIdade\\CalculoIdade\\7.Calculando a idade.cs",
+              "RelativeDocumentMoniker": "CalculoIdade\\7.Calculando a idade.cs",
+              "ToolTip": "C:\\MeuSiteASP.NET\\CalculoIdade\\CalculoIdade\\7.Calculando a idade.cs",
+              "RelativeToolTip": "CalculoIdade\\7.Calculando a idade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T03:15:51.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
